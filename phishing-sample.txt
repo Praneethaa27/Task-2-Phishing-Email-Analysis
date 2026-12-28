@@ -1,0 +1,16 @@
+SYNTHETIC TRAINING SAMPLE — NOT A REAL EMAIL
+From: Account Security <security@account-alert.example>
+To: student@example.com
+Reply-To: support@verification.example
+Return-Path: <bounce@verification.example>
+Subject: Urgent: Account suspension notice
+Authentication-Results: receiver.example; spf=fail smtp.mailfrom=verification.example; dkim=none; dmarc=fail header.from=account-alert.example
+
+Dear Customer,
+Your account will be suspend in 24 hours. Verify your informations immediately or lose access.
+Displayed link: https://account.example/security
+Actual destination (defanged): hxxps://verification[.]example/login
+Thank you,
+Account Security Team
+
+Attachments: None
